@@ -7,8 +7,8 @@ import CartPage from './pages/CartPage';
 
 function App() {
   return (
-    <BrowserRouter>
-      <Navbar />
+<BrowserRouter basename="/paradise-nursery">
+    <Navbar />
 
       <Routes>
         <Route path="/" element={<LandingPage />} />
